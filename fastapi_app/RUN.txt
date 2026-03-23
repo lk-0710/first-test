@@ -1,0 +1,14 @@
+Relilearn 后端：FastAPI + Python（/api/* 约定见 app/main.py）
+
+1. 安装 Python 3.10+，在本目录（fastapi_app）执行：
+   python -m venv .venv
+   .venv\Scripts\pip install -r requirements.txt
+
+2. 数据库：使用 server/.env 里的 DATABASE_URL（会自动加载）；建表仍在 server 目录执行 npm run db:schema。
+
+3. 启动 API（默认 8000，与 web 开发代理一致）：
+   .venv\Scripts\python -m uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+
+4. 健康检查：GET http://127.0.0.1:8000/api/health
+
+5. 部署到 Render 等平台时，见仓库根目录 render.yaml 与 DEPLOY.md。

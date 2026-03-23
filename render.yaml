@@ -1,0 +1,19 @@
+# Render Blueprint：Dashboard → New → Blueprint → 选本仓库 → Apply
+# 首次需在 Render 里手动填：DATABASE_URL（Neon）、JWT_SECRET（长随机串）
+# 部署后访问：https://<服务名>.onrender.com/relilearn_c_teaching_system.html
+services:
+  - type: web
+    name: relilearn-api
+    runtime: python
+    plan: free
+    rootDir: fastapi_app
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12"
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        sync: false

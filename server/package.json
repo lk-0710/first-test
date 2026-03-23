@@ -1,0 +1,24 @@
+{
+  "name": "relilearn-db-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Relilearn — PostgreSQL 建表、迁移与运维脚本（API 在 ../fastapi_app）",
+  "scripts": {
+    "dev": "node scripts/print-dev-hint.js",
+    "start": "node scripts/print-dev-hint.js",
+    "db:init": "node scripts/init-db.js",
+    "db:migrate": "node scripts/apply-migration-001.js",
+    "db:schema": "node scripts/apply-schema.js",
+    "user:list": "node scripts/list-users.js",
+    "user:set-password": "node scripts/set-user-password.js",
+    "user:delete": "node scripts/delete-user.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "pg": "^8.13.0"
+  }
+}

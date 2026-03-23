@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-brand-page text-slate-900 antialiased font-sans;
+}
+
+/* Markdown 题面 */
+.prose-relilearn {
+  @apply text-slate-700 leading-relaxed max-w-none;
+}
+.prose-relilearn h1,
+.prose-relilearn h2,
+.prose-relilearn h3 {
+  @apply font-semibold text-slate-800 mt-4 mb-2;
+}
+.prose-relilearn pre {
+  @apply bg-slate-900 text-green-400 p-3 rounded-lg text-sm overflow-x-auto;
+}
+.prose-relilearn code {
+  @apply text-sm bg-slate-100 px-1 rounded;
+}
+.prose-relilearn pre code {
+  @apply bg-transparent p-0 text-green-400;
+}
+.prose-relilearn ul {
+  @apply list-disc pl-5 my-2;
+}
+.prose-relilearn table {
+  @apply w-full text-sm border-collapse my-2;
+}
+.prose-relilearn th,
+.prose-relilearn td {
+  @apply border border-slate-200 px-2 py-1;
+}
